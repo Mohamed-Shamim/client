@@ -1,24 +1,8 @@
 import React from "react";
 import { Logo } from "./Logo";
 import { FooterPhysics } from "./FooterPhysics";
-
-const navLinks = [
-  { href: "/team", label: "Team" },
-  { href: "/customizer", label: "Customizer" },
-  { href: "/about", label: "About" },
-];
-
-const boardUrls = [
-  { skateboard: "/all-board/black-yellow-complete.png" },
-  { skateboard: "/all-board/onimask-complete.png" },
-  { skateboard: "/all-board/yellow-black-complete.png" },
-  { skateboard: "/all-board/thank-you-complete.png" },
-  { skateboard: "/all-board/red-white-complete.png" },
-  { skateboard: "/all-board/pink-drop-complete.png" },
-  { skateboard: "/all-board/grid-streaks-complete.png" },
-  { skateboard: "/all-board/green-navy-complete.png" },
-  { skateboard: "/all-board/gray-black-complete.png" },
-];
+import { boardUrls, navLinks } from "@/constants/intext";
+import Image from "next/image";
 
 const Footer = () => {
   const boardTextureUrls = boardUrls
@@ -28,9 +12,10 @@ const Footer = () => {
   return (
     <footer className=" relative bg-teaxture bg-zinc-900 text-white overflow-hidden">
       <div className="relative h-[90vh] p-12 md:aspect-auto ">
-        <img
+        <Image
           src="/all-board/pexels-artempodrez-4816744.jpg"
           alt=""
+          fill
           className="object-center absolute inset-0 h-full w-full object-cover"
         />
         <Logo className="pointer-events-none relative h-16 mix-blend-exclusion md:h-20" />

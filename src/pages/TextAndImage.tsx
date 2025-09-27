@@ -5,43 +5,7 @@ import clsx from "clsx";
 import { Button } from "@/components/Button";
 import { Heading } from "@/components/Heading";
 import ParallaxImage from "@/components/ParallaxImage";
-
-const textAndImageData = [
-  {
-    id: "1",
-    heading: "Crafted for the Kickflip",
-    pra: "Built for big tricks and hard landings, our boards are designed to handle every flip, grind, and bail. Perfect balance, every time.",
-    image: "/all-board/guy-1.png",
-    theme: "Blue",
-    background: "/all-board/paint-background.png",
-  },
-  {
-    id: "2",
-    heading: "Not Just a Deck, It’s Your Canvas",
-    pra: "Each board is a canvas for expression, crafted for those who treat the backstreets as their own art gallery.",
-    image: "/all-board/guy-2.png",
-    theme: "Orange",
-    variation: "imageOnLeft",
-    background: "/all-board/paint-background.png",
-  },
-  {
-    id: "3",
-    heading: "Built for Hard Landings",
-    pra: "Skateboarding isn’t always smooth. Our boards are built tough to survive the scuffs, scratches, and slams that come with real skating.",
-    image: "/all-board/guy-3.png",
-    theme: "Navy",
-    background: "/all-board/paint-background.png",
-  },
-  {
-    id: "4",
-    heading: "Fueling the Next Generation",
-    pra: "We’re committed to supporting young skaters and DIY projects, giving back to the communities that keep skateboarding alive and evolving.",
-    image: "/all-board/guy-4.png",
-    theme: "Lime",
-    variation: "imageOnLeft",
-    background: "/all-board/paint-background.png",
-  },
-];
+import { textAndImageData } from "@/constants/intext";
 
 const StickyTextAndImage = () => {
   return (

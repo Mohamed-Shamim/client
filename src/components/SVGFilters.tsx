@@ -3,7 +3,7 @@ export function SVGFilters() {
     <svg className="h-0 w-0">
       <defs>
         {Array.from({ length: 5 }).map((_, index) => (
-          <filter id={`squiggle-${index}`} key={index}>
+          <filter id={`squiggle-${index}`} key={`svg-filter-${index}`}>
             <feTurbulence
               baseFrequency="0.05"
               id="turbulence"

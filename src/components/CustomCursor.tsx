@@ -57,10 +57,13 @@ export default function CustomCursor() {
       className="fixed inset-0 overflow-hidden z-[9999] pointer-events-none"
     >
       {images.map((src, i) => (
-        <img
-          key={i}
+        <Image
+          key={`cursor-image-${i}`}
           src={src}
-          className=" w-[200px] h-[250px] object-cover"
+          width={200}
+          height={250}
+          unoptimized
+          className="w-[200px] h-[250px] object-cover"
           alt=""
           style={{ zIndex: 4 - i }}
         />

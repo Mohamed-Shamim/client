@@ -2,6 +2,7 @@
 import React from "react";
 import { LazyYouTubePlayer } from "@/components/LazyYouTubePlayer";
 import clsx from "clsx";
+import Image from "next/image";
 
 const MASK_CLASSES =
   "[mask-image:url(/video-mask.png)] [mask-mode:alpha] [mask-position:center] [mask-repeat:no-repeat] [mask-size:contain] ";
@@ -27,9 +28,10 @@ const VideoBlock = () => {
         {/* Provide a valid YouTube video ID */}
         <div className={clsx(MASK_CLASSES, "relative h-full ")}>
           <LazyYouTubePlayer youTubeID="44I29krtxaw" />{" "}
-          <img
+          <Image
             src="/image-texture.png"
             alt=""
+            fill
             className="pointer-events-none object-center opacity-55  "
           />
         </div>

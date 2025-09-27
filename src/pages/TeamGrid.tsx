@@ -1,39 +1,10 @@
 import { Button } from "@/components/Button";
 import { Heading } from "@/components/Heading";
 import { SkaterScribble } from "@/components/SkaterScribble";
+import { TeamGridData } from "@/constants/intext";
 import clsx from "clsx";
 import React from "react";
-
-const TeamGridData = [
-  {
-    id: "1",
-    background: "/all-board/sophie-back.png",
-    foreground: "/all-board/sophie-front.png",
-    name: "Sophie Castillo",
-    color: "text-brand-blue",
-  },
-  {
-    id: "1",
-    background: "/all-board/carter-back.png",
-    foreground: "/all-board/carter-front.png",
-    name: "Sophie Castillo",
-    color: "text-brand-lime",
-  },
-  {
-    id: "1",
-    background: "/all-board/dylan-back.png",
-    foreground: "/all-board/dylan-front.png",
-    name: "Sophie Castillo",
-    color: "text-brand-orange",
-  },
-  {
-    id: "1",
-    background: "/all-board/jordan-back.png",
-    foreground: "/all-board/jordan-front.png",
-    name: "Sophie Castillo",
-    color: "text-brand-pink",
-  },
-];
+import Image from "next/image";
 
 const TeamGrid = () => {
   return (
@@ -54,17 +25,19 @@ const TeamGrid = () => {
             >
               <div className=" stack-layout overflow-hidden">
                 <SkaterScribble className={clsx("relative z-10", item.color)} />
-                <img
+                <Image
                   src={item.background}
                   alt=""
                   width={500}
+                  height={375}
                   className=" scale-110 transform transition-all duration-1000 ease-in-out group-hover:scale-100 group-hover:brightness-75 group-hover:saturate-[.8]"
                 />
 
-                <img
+                <Image
                   src={item.foreground}
                   alt=""
                   width={500}
+                  height={375}
                   className="transform transition-transform duration-1000 z-10 ease-in-out group-hover:scale-110 "
                 />
 

@@ -1,16 +1,9 @@
-import Link from "next/link";
 import React from "react";
 import { Button } from "./Button";
 import { Logo } from "./Logo";
-type Props = {};
+import { navLinks } from "@/constants/intext";
 
-const navLinks = [
-  { href: "/team", label: "Team" },
-  { href: "/customizer", label: "Customizer" },
-  { href: "/about", label: "About" },
-];
-
-const Header = ({}: Props) => {
+const Header = () => {
   return (
     <header className="header absolute top-0 left-0 right-2 text-brand-purple z-50 h-32 px-4 py-4 hd:h-32 overflow-hidden ">
       <div className="mx-auto w-full max-w-6xl grid md:grid-cols-[1fr_auto_1fr] grid-cols-[auto_auto] items-center gap-6 ">

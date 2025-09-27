@@ -2,6 +2,7 @@
 
 import clsx from "clsx";
 import React, { useEffect, useRef } from "react";
+import Image from "next/image";
 
 const ParallaxImage = ({ forgroundImage, backgroundImage, className }) => {
   const backgroundRef = useRef<HTMLDivElement>(null);
@@ -61,16 +62,26 @@ const ParallaxImage = ({ forgroundImage, backgroundImage, className }) => {
         ref={backgroundRef}
         className="col-start-1 row-start-1 transition-transform"
       >
-        <img src={backgroundImage} alt="background" className="w-11/12" />
+        <Image
+          src={backgroundImage}
+          alt="background"
+          width={500}
+          height={281}
+          className="w-11/12"
+          style={{ height: "auto" }}
+        />
       </div>
       <div
         ref={forgroundRef}
         className="col-start-1 row-start-1 transition-transform"
       >
-        <img
+        <Image
           src={forgroundImage}
           alt="foreground"
+          width={667}
+          height={500}
           className="h-full max-h-[500px] w-auto"
+          style={{ width: "auto" }}
         />
       </div>
     </div>
