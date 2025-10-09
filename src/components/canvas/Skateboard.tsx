@@ -4,6 +4,7 @@ import { useGLTF, useTexture } from "@react-three/drei";
 import { GLTF } from "three-stdlib";
 import { useFrame } from "@react-three/fiber";
 import gsap from "gsap";
+import { update } from "three/examples/jsm/libs/tween.module.js";
 
 type skateboardProps = {
   wheelTextureURLs: string[];
@@ -13,6 +14,7 @@ type skateboardProps = {
   truckColors: string;
   boltColor: string;
   constonWheelSpin?: boolean;
+  pose?: "upright" | "side";
 };
 
 type GLTFResult = GLTF & {
@@ -39,6 +41,7 @@ export function Skateboard({
   truckColors,
   boltColor,
   constonWheelSpin = false,
+  pose = "upright",
 }: skateboardProps) {
   const wheelRefs = useRef<THREE.Object3D[]>([]);
 
@@ -177,8 +180,27 @@ export function Skateboard({
     }
   }, [constonWheelSpin]);
 
+  const position = useMemo(
+    () =>
+      ({
+        upright: {
+          position: [0, 0, 0],
+          rotation: [0, 0, 0],
+        },
+        side: {
+          rotation: [0, 0, Math.PI / 2],
+          position: [0, 0.295, 0],
+        },
+      } as const),
+    []
+  );
+
   return (
-    <group dispose={null}>
+    <group
+      dispose={null}
+      rotation={position[pose].rotation}
+      position={position[pose].position}
+    >
       <group name="Scene">
         <mesh
           name="GripTape"

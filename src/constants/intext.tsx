@@ -1,3 +1,5 @@
+import { color } from "three/tsl";
+
 export const navLinks = [
   { href: "/team", label: "Team" },
   { href: "/customizer", label: "Customizer" },
@@ -154,5 +156,100 @@ export const skateboardTextureData = [
     skateboardWhell: "/all-board/wheel-green.png",
     truckColor: "#6f6e6a",
     boltColor: "#6f6e6a",
+  },
+];
+
+export const boardCustomizer = [
+  {
+    uid: "etettet",
+    texture: "/all-board/wheel-black.png",
+    category: "wheel",
+  },
+  {
+    uid: "etettet",
+    texture: "/all-board/wheel-blue.png",
+    category: "wheel",
+  },
+  {
+    uid: "etettet",
+    texture: "/all-board/wheel-cream.png",
+    category: "wheel",
+  },
+  {
+    uid: "etettet",
+    texture: "/all-board/wheel-green.png",
+    category: "wheel",
+  },
+  {
+    uid: "etettet",
+    texture: "/all-board/wheel-navy.png",
+    category: "wheel",
+  },
+  {
+    uid: "etettet",
+    texture: "/all-board/wheel-pink.png",
+    category: "wheel",
+  },
+  {
+    uid: "etettet",
+    texture: "/all-board/wheel-purple.png",
+    category: "wheel",
+  },
+  {
+    uid: "etettet",
+    texture: "/all-board/wheel-red.png",
+    category: "wheel",
+  },
+  {
+    uid: "etettet",
+    texture: "/all-board/wheel-yellow.png",
+    category: "wheel",
+  },
+
+  {
+    uid: "eyeyyeyey",
+    color: "#6f6e6a",
+    category: "metal",
+  },
+  {
+    uid: "eyeyyeyey",
+    color: "#6f6e6a",
+    category: "metal",
+  },
+  {
+    uid: "eyeyyeyey",
+    color: "#6f6e6a",
+    category: "metal",
+  },
+  {
+    uid: "eyeyyeyey",
+    color: "#6f6e6a",
+    category: "metal",
+  },
+
+  {
+    uid: "bbbbbtst",
+    texture: "/all-board/black-and-yellow.png",
+    category: "deck",
+  },
+  {
+    uid: "bbbbbtst",
+    texture: "/all-board/black-and-yellow.png",
+    category: "deck",
+  },
+  {
+    uid: "bbbbbtst",
+    texture: "/all-board/black-and-yellow.png",
+    category: "deck",
+  },
+  {
+    uid: "bbbbbtst",
+    texture: "/all-board/black-and-yellow.png",
+    category: "deck",
+  },
+  {
+    uid: "bbbbbtst",
+    texture: "/all-board/black-and-yellow.png",
+    category: "deck",
   },
 ];
